@@ -10,5 +10,5 @@ Je regroupe ici tout script et configuration pour l installation de mon system.
   * Configuration basic
   * Gnome
   * i3wm
-
+* Script
 ***

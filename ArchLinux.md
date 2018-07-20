@@ -3,8 +3,8 @@
 ## Installation
 
 Documentation:
-[ https://wiki.archlinux.org/index.php/Installation_guide ]
-[  ]
+[ [https://wiki.archlinux.org/index.php/Installation_guide](https://wiki.archlinux.org/index.php/Installation_guide) ]
+
 
 ### Introduction
 Plusieurs point sur cette installation.
@@ -19,8 +19,14 @@ Je vais essayer au maximum de documenter et expliquer les diferents intervenants
 1. Telecharger l'image [archlinux](https://www.archlinux.org/) et la copier sur votre clef usb favorite.
    Il faut toujours verify la signature de l image ([surtout si vous la telecharger depuis un mirroir http ...](http://www2.cs.arizona.edu/stork/packagemanagersecurity/attacks-on-package-managers.html#explanation))
    (En construction ...)
+
 2. Evidament il faut passer sont Boot mode en "Legacy" dans votre BIOS et booter la clef.
+
 3. Connectection a Internet.\
 Vous venez de booter sur votre clef Arch l une des premiers chose a faire est de vous connecter au monde des internet
 Soit vous vous connecter en ethernet, sinon vous pouvez utiliser `wifi-menu`\
-Tester votre connexion a l'aide de ping ! `ping 8.8.8.8` ou `ping www.archlinux.org`
+Tester votre connexion a l'aide de ping !\
+ `# ping 8.8.8.8` ou `# ping www.archlinux.org`
+
+4. Mettre à jour l'horloge du système\
+`# timedatectl set-ntp true`
